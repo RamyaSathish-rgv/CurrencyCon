@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="converter">
+        <h2>Currency Converter</h2>
+
+        <input type="number" id="amount" placeholder="Enter amount">
+
+        <select id="fromCurrency">
+            <option value="INR">India (INR)</option>
+            <option value="USD">USA (USD)</option>
+            <option value="GBP">UK (GBP)</option>
+            <option value="EUR">France (EUR)</option>
+            <option value="JPY">Japan (JPY)</option>
+            <option value="KRW">Korea (KRW)</option>
+            <option value="CNY">China (CNY)</option>
+            <option value="CAD">Canada (CAD)</option>
+            <option value="AUD">Australia (AUD)</option>
+            <option value="SGD">Singapore (SGD)</option>
+        </select>
+
+        <select id="toCurrency">
+            <option value="USD">USA (USD)</option>
+            <option value="INR">India (INR)</option>
+            <option value="GBP">UK (GBP)</option>
+            <option value="EUR">France (EUR)</option>
+            <option value="JPY">Japan (JPY)</option>
+            <option value="KRW">Korea (KRW)</option>
+            <option value="CNY">China (CNY)</option>
+            <option value="CAD">Canada (CAD)</option>
+            <option value="AUD">Australia (AUD)</option>
+            <option value="SGD">Singapore (SGD)</option>
+        </select>
+
+        <button onclick="swapCurrencies()">🔁 Swap</button>
+        <button onclick="convert()">Convert</button>
+
+        <p id="result"></p>
+    </div>
+
+    <!-- ===== Place Info Modal ===== -->
+    <div id="placeModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">×</span>
+            <h2 id="placeName"></h2>
+            <p id="placeCountry"></p>
+            <p id="placeDesc"></p>
+            <p id="placeFact"></p>
+        </div>
+    </div>
+
+    <!-- ===== JS ===== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
